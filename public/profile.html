@@ -1,37 +1,76 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Defines the character encoding and responsive viewport settings. -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Sets the browser tab title for the user profile page. -->
   <title>Profile - Banana Math Challenge</title>
+
+  <!-- Links the external CSS file responsible for the page styling. -->
   <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
+  <!-- Placeholder where the navigation bar is dynamically loaded. -->
   <header id="nav"></header>
+
+  <!-- Main container that holds all user profile sections. -->
   <main class="wrap">
+
+    <!-- Profile overview section displaying user information and statistics. -->
     <section class="card">
+
+      <!-- Displays the profile heading, which can be updated dynamically. -->
       <h2 id="title">My profile</h2>
+
+      <!-- Container where the user's game statistics are dynamically displayed. -->
       <div class="stats" id="stats"></div>
+
+      <!-- Heading for the user's recently completed games. -->
       <h3>Recent scores</h3>
+
+      <!-- Canvas element used to render a graphical representation of recent scores. -->
       <canvas id="chart" width="700" height="220"></canvas>
+
+      <!-- Table displaying the user's recent game results. -->
       <table><thead><tr><th>Mode</th><th>Level</th><th>Score</th><th>Finished</th></tr></thead><tbody id="recent"></tbody></table>
     </section>
 
+    <!-- Achievements section displaying badges earned by the user. -->
     <section class="card">
+
+      <!-- Displays the achievements heading and the achievement count. -->
       <h2>🏅 Achievements <span class="muted" id="achCount"></span></h2>
+
+      <!-- Container where earned achievements are dynamically displayed. -->
       <div class="achs" id="achs"></div>
     </section>
 
+    <!-- Account security section allowing users to change their passwords. -->
     <section class="card">
       <h2>🔒 Change password</h2>
+
+      <!-- Form for submitting the current and new password. -->
       <form id="pwForm">
+
+        <!-- Input field for entering the user's existing password. -->
         <label for="cp">Current password</label><input id="cp" type="password" autocomplete="current-password" required>
+
+        <!-- Input field for entering the new password, requiring at least 8 characters as indicated by the label. -->
         <label for="np">New password (min 8 characters)</label><input id="np" type="password" autocomplete="new-password" required>
+
+        <!-- Button that submits the password update form. -->
         <p><button type="submit">Update password</button></p>
       </form>
+
+      <!-- Displays feedback messages related to password updates. -->
       <p id="msg" class="msg"></p>
     </section>
   </main>
+
+  <!-- Loads the profile JavaScript module for retrieving and managing user profile data. -->
   <script type="module" src="/js/profile.js"></script>
 </body>
 </html>
