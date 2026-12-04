@@ -1,52 +1,88 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Defines the character encoding and responsive viewport settings. -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Sets the title displayed in the browser tab. -->
   <title>Banana Math Challenge</title>
+
+  <!-- Links the external stylesheet for the website's visual design. -->
   <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
+  <!-- Placeholder where the navigation bar is dynamically loaded. -->
   <header id="nav"></header>
+
+  <!-- Main container that holds all homepage content. -->
   <main class="wrap">
+
+    <!-- Hero section introducing the Banana Math Challenge game. -->
     <section class="hero">
       <h1>Solve the <span class="grad">Banana</span> puzzle! 🍌</h1>
       <p>Find the missing digit before time runs out, and climb the live leaderboard.</p>
+
+      <!-- Placeholder for dynamically displayed call-to-action content. -->
       <div id="cta"></div>
     </section>
 
+    <!-- Two-column layout containing authentication forms and live activity feed. -->
     <section class="grid two">
+
+      <!-- Authentication card containing login and registration forms. -->
       <div class="card" id="authCard">
+
+        <!-- Tabs allow users to switch between login and account registration. -->
         <div class="tabs">
           <button class="active" data-tab="login">Log in</button>
           <button data-tab="register">Create account</button>
         </div>
+
+        <!-- Login form for existing users to access their accounts. -->
         <form id="loginForm">
           <label for="lu">Username</label><input id="lu" autocomplete="username" required>
           <label for="lp">Password</label><input id="lp" type="password" autocomplete="current-password" required>
           <p><button type="submit">Log in</button></p>
         </form>
+
+        <!-- Registration form for new users to create an account. -->
         <form id="registerForm" class="hidden">
           <label for="ru">Username (3-30 letters, numbers, _)</label><input id="ru" autocomplete="username" required>
           <label for="re">Email</label><input id="re" type="email" autocomplete="email" required>
           <label for="rp">Password (min 8 characters)</label><input id="rp" type="password" autocomplete="new-password" required>
           <p><button type="submit">Create account</button></p>
         </form>
+
+        <!-- Displays authentication-related messages and feedback to the user. -->
         <p id="msg" class="msg"></p>
       </div>
 
+      <!-- Live activity card displaying online users and recently completed games. -->
       <div class="card">
         <h2>🔴 Live feed <span class="pill" id="online">0 online</span></h2>
+
+        <!-- List where recent game activity is dynamically displayed. -->
         <ul class="feed" id="feed"><li class="muted">Waiting for the next finished game...</li></ul>
       </div>
     </section>
 
+    <!-- Three-column section explaining the basic steps of playing the game. -->
     <section class="grid three">
+
+      <!-- First step introduces the player to the banana math puzzle. -->
       <div class="card step"><span class="num">1</span><h3>Look at the puzzle</h3><p class="muted">A banana equation has one digit missing.</p></div>
+
+      <!-- Second step explains how players select their answers. -->
       <div class="card step"><span class="num">2</span><h3>Pick the digit</h3><p class="muted">Click 0-9 or use your keyboard. Beat the clock!</p></div>
+
+      <!-- Third step explains the achievement and leaderboard features. -->
       <div class="card step"><span class="num">3</span><h3>Earn badges</h3><p class="muted">Build streaks, unlock achievements, top the leaderboard.</p></div>
     </section>
   </main>
+
+  <!-- Loads the homepage JavaScript module for authentication and dynamic page functionality. -->
   <script type="module" src="/js/home.js"></script>
 </body>
 </html>
