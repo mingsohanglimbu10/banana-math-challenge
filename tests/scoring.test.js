@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 const { calculateScore } = require('../src/services/scoring');
 
 test('instant answer on easy, streak 1 gives max time bonus', () => {

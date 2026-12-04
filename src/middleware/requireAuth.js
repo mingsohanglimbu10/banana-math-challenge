@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 // VIRTUAL IDENTITY: checks the JWT stored in the httpOnly cookie
 const jwt = require('jsonwebtoken');
 

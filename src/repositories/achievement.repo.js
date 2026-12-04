@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 const db = require('../config/db');
 
 exports.getCodes = async (userId) => {

@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 const repo = require('../repositories/game.repo');
 const achievements = require('../services/achievements.service');
 

@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 // SECURITY: rate limiting against brute force and spam
 const rateLimit = require('express-rate-limit');
 

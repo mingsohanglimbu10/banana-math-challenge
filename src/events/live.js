@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 // EVENT-DRIVEN (advanced): Server-Sent Events push live updates to every open browser.
 const clients = new Set();
 

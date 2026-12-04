@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 // MySQL connection pool (INTEROPERABILITY: Node <-> MySQL via mysql2)
 const mysql = require('mysql2/promise');
 

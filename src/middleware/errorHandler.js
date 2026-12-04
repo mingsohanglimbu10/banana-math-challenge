@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 // One place that turns errors into JSON responses
 module.exports = (err, req, res, next) => {
   const status = err.status || 500;

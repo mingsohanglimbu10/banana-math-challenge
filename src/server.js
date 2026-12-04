@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 require('dotenv').config(); // load .env BEFORE anything reads process.env
 
 if (!process.env.JWT_SECRET || process.env.JWT_SECRET.length < 16) {

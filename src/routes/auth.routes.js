@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 const router = require('express').Router();
 const wrap = require('../middleware/asyncHandler');
 const requireAuth = require('../middleware/requireAuth');

@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 // All SQL for games, rounds, leaderboard and stats. Parameterised (?) everywhere.
 const db = require('../config/db');
 

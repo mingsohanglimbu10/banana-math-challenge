@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 // EVENT-DRIVEN: listeners that react to game events (logging, stats, live feed).
 const events = require('./gameEvents');
 const live = require('./live');
