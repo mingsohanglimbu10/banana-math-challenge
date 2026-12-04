@@ -1,26 +1,52 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Defines the character encoding and responsive viewport settings. -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Sets the browser tab title for the leaderboard page. -->
   <title>Leaderboard - Banana Math Challenge</title>
+
+  <!-- Links the external CSS file for page styling. -->
   <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
+  <!-- Placeholder where the navigation bar is dynamically loaded. -->
   <header id="nav"></header>
+
+  <!-- Main container that holds the leaderboard content. -->
   <main class="wrap">
     <section class="card">
+
+      <!-- Displays the leaderboard heading and current number of online players. -->
       <h2>🏆 Leaderboard <span class="pill" id="online">0 online</span></h2>
+
+      <!-- Allows players to filter leaderboard results by game mode. -->
       <div class="filters" id="fMode"><button class="active" data-v="classic">Classic</button><button data-v="timeattack">Time Attack</button></div>
+
+      <!-- Provides difficulty-based filters for leaderboard results. -->
       <div class="filters" id="fDiff"><button class="active" data-v="all">All levels</button><button data-v="easy">Easy</button><button data-v="medium">Medium</button><button data-v="hard">Hard</button></div>
+
+      <!-- Allows players to view rankings across different time periods. -->
       <div class="filters" id="fPeriod"><button class="active" data-v="all">All time</button><button data-v="week">This week</button></div>
+
+      <!-- Leaderboard table displaying player rankings and game statistics. -->
       <table>
+        <!-- Defines the column headings for the leaderboard. -->
         <thead><tr><th>#</th><th>Player</th><th>Best score</th><th>Games</th></tr></thead>
+
+        <!-- Table body where leaderboard records are dynamically inserted. -->
         <tbody id="board"></tbody>
       </table>
+
+      <!-- Informs players about live leaderboard updates and practice mode ranking rules. -->
       <p class="muted">Updates live when someone finishes a game. Practice games are not ranked.</p>
     </section>
   </main>
+
+  <!-- Loads the leaderboard JavaScript module responsible for fetching and displaying rankings. -->
   <script type="module" src="/js/leaderboard.js"></script>
 </body>
 </html>
