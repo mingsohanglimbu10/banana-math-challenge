@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 import { api } from './api.js';
 import { $, initPage, listenLive, MODE_LABEL } from './ui.js';
 

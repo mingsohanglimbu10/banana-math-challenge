@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 // INTEROPERABILITY: browser <-> our REST API (JSON over HTTP).
 // The httpOnly cookie is sent automatically by the browser.
 // X-Requested-With is the CSRF guard header the server requires on POST requests.

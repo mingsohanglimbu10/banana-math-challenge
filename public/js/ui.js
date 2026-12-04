@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 // Shared UI helpers: navigation, theme, sound, toasts, live updates.
 import { api } from './api.js';
 

@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 // EVENT-DRIVEN GUI: DOM events (click, keydown), a timer, and the event bus.
 import { api } from './api.js';
 import { bus } from './eventBus.js';
