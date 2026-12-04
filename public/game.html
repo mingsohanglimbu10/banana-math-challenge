@@ -1,42 +1,76 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Defines the character encoding and responsive viewport settings. -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Sets the browser tab title for the game page. -->
   <title>Play - Banana Math Challenge</title>
+
+  <!-- Links the external CSS file responsible for the page styling. -->
   <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
+  <!-- Placeholder where the navigation bar is dynamically loaded. -->
   <header id="nav"></header>
+
+  <!-- Main container that holds all game-related sections. -->
   <main class="wrap">
 
+    <!-- Game setup section where players select their preferred game mode and difficulty. -->
     <section class="card" id="setup">
       <h2>Choose your game</h2>
+
+      <!-- Provides different game modes for players to choose from. -->
       <div class="choices" id="modeChoices">
+        <!-- Classic mode provides three lives and a timer for every puzzle. -->
         <button class="choice active" data-mode="classic"><span class="ic">❤️</span><b>Classic</b><small>3 lives, timer on every puzzle</small></button>
+
+        <!-- Time Attack mode gives players 60 seconds, with a time penalty for incorrect answers. -->
         <button class="choice" data-mode="timeattack"><span class="ic">⏱️</span><b>Time Attack</b><small>60 seconds total, wrong = -5s</small></button>
+
+        <!-- Practice mode allows players to solve puzzles without a timer or ranking. -->
         <button class="choice" data-mode="practice"><span class="ic">🧘</span><b>Practice</b><small>No timer, no pressure, not ranked</small></button>
       </div>
+
+      <!-- Displays the available difficulty levels and their score multipliers. -->
       <b>Difficulty</b><br>
       <div class="seg" id="diffChoices">
         <button class="active" data-diff="easy">Easy ×1</button>
         <button data-diff="medium">Medium ×2</button>
         <button data-diff="hard">Hard ×3</button>
       </div>
+
+      <!-- Button that starts the game using the selected mode and difficulty. -->
       <div><button class="btn big" id="start">▶ Start game</button></div>
+
+      <!-- Informs players about the hint system and its effect on scoring. -->
       <p class="muted">💡 Hints show 5 possible digits but halve the points. You get 3 per game.</p>
     </section>
 
+    <!-- Main gameplay section, initially hidden until the game starts. -->
     <section class="card hidden" id="play">
+
+      <!-- Heads-up display showing the player's current game statistics. -->
       <div class="hud">
         <span class="chip">Score <b id="score">0</b></span>
         <span class="chip">🔥 <b id="streak">0</b></span>
         <span class="chip" id="livesChip">❤️ <b id="lives">3</b></span>
         <span class="chip">⏱ <b id="timer">0</b></span>
       </div>
+
+      <!-- Progress bar used to visually represent game progress. -->
       <div class="bar"><i id="bar"></i></div>
+
+      <!-- Container displaying the current banana math puzzle image. -->
       <div class="puzzle" id="puzzleBox"><img id="puzzle" alt="Banana puzzle: find the missing digit"></div>
+
+      <!-- Container where the numerical answer buttons are dynamically generated. -->
       <div class="keypad" id="keypad"></div>
+
+      <!-- Contains the hint button, end-game button, and keyboard instructions. -->
       <div class="row">
         <button class="ghost" id="hintBtn">💡 Hint (<span id="hints">3</span>)</button>
         <button class="ghost" id="quitBtn">🏁 End game</button>
@@ -44,19 +78,31 @@
       </div>
     </section>
 
+    <!-- Game result section, initially hidden until the game ends. -->
     <section class="card result hidden" id="result">
       <h2>Game over!</h2>
+
+      <!-- Displays the player's final score after completing the game. -->
       <div class="big" id="finalScore">0</div>
+
+      <!-- Displays additional information about the completed game. -->
       <p class="muted" id="finalInfo"></p>
+
+      <!-- Container for displaying newly unlocked achievements. -->
       <div class="ach-row" id="newAch"></div>
+
+      <!-- Provides options to restart the game or visit the leaderboard. -->
       <div class="row" style="justify-content:center">
         <button class="btn" id="again">Play again</button>
         <a class="btn ghost" href="/leaderboard.html">🏆 Leaderboard</a>
       </div>
     </section>
 
+    <!-- Displays game-related messages and feedback to the player. -->
     <p id="msg" class="msg"></p>
   </main>
+
+  <!-- Loads the main game JavaScript module containing the gameplay functionality. -->
   <script type="module" src="/js/game.js"></script>
 </body>
 </html>
