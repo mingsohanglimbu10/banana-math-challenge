@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 // Pure scoring rules (no database), so they are easy to unit test.
 const SETTINGS = {
   easy:   { timeLimit: 30, multiplier: 1 },

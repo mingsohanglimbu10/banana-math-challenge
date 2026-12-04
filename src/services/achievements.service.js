@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 // Awards achievements (rules live in achievements.js, storage in the repo)
 const { DEFS, evaluate } = require('./achievements');
 const repo = require('../repositories/achievement.repo');

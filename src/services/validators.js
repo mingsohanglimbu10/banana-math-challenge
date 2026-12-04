@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 // Pure input validation. Each returns an error message, or null if OK.
 exports.validatePassword = (password) =>
   typeof password === 'string' && password.length >= 8 && password.length <= 100

@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 // INTEROPERABILITY: the ONLY file that talks to the external Banana API
 // (REST over HTTPS, JSON). Docs: https://marcconrad.com/uob/banana/doc.php
 // ADVANCED: keeps a small buffer of pre-fetched puzzles so players never wait.

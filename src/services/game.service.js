@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 // Game rules: modes, lives, hints, server-side answer checking and timing.
 const repo = require('../repositories/game.repo');
 const banana = require('./banana.service');

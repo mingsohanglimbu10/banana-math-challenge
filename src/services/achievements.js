@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 // Pure achievement rules (no database).
 const DEFS = {
   FIRST_GAME:  { name: 'First Peel',      description: 'Finish your first game',            icon: '🍌' },

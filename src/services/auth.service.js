@@ -1,4 +1,3 @@
-// AI-assisted: scaffold generated with Claude (Anthropic); reviewed and adapted by the student. See README.
 // VIRTUAL IDENTITY: registration, login (bcrypt + JWT), lockout, password change
 const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
