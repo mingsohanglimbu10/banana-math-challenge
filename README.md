@@ -128,11 +128,6 @@ You need Node.js, MySQL and Git installed.
 
 To run the tests, use `npm test`. They cover the scoring rules, the achievements and the input validation.
 
-## Using other people's code and AI
-
-I used an AI assistant (Claude, by Anthropic) to help generate the first version of the code. I then ran it, read through it, and changed parts of it. Every code file has a comment at the top saying it was AI-assisted.
-
-> **TO FILL IN (be honest and specific):** list what you wrote or changed yourself (for example: the database name, UI changes, bugs you fixed, anything you rewrote) and what stayed as generated. Also say that you did not use AI for the video.
 
 Other things I used:
 
