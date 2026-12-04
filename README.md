@@ -1,6 +1,4 @@
-<<<<<<< HEAD
-# Banana Math Challenge 
-=======
+
 # Banana Math Challenge
 
 This is my project for CIS046-3 Software For Enterprise (Assignment 1). It's a web game built around the Banana API from Marc Conrad's site. The API gives you a picture of an equation with one digit missing, and you have to work out which digit (0-9) it is. I used plain JavaScript for the front end, Node.js with Express for the server, and MySQL for the database.
