@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile - Banana Math Challenge</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header id="nav"></header>
+  <main class="wrap">
+    <section class="card">
+      <h2 id="title">My profile</h2>
+      <div class="stats" id="stats"></div>
+      <h3>Recent scores</h3>
+      <canvas id="chart" width="700" height="220"></canvas>
+      <table><thead><tr><th>Mode</th><th>Level</th><th>Score</th><th>Finished</th></tr></thead><tbody id="recent"></tbody></table>
+    </section>
+
+    <section class="card">
+      <h2>🏅 Achievements <span class="muted" id="achCount"></span></h2>
+      <div class="achs" id="achs"></div>
+    </section>
+
+    <section class="card">
+      <h2>🔒 Change password</h2>
+      <form id="pwForm">
+        <label for="cp">Current password</label><input id="cp" type="password" autocomplete="current-password" required>
+        <label for="np">New password (min 8 characters)</label><input id="np" type="password" autocomplete="new-password" required>
+        <p><button type="submit">Update password</button></p>
+      </form>
+      <p id="msg" class="msg"></p>
+    </section>
+  </main>
+  <script type="module" src="/js/profile.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Banana Math Challenge</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header id="nav"></header>
+  <main class="wrap">
+    <section class="hero">
+      <h1>Solve the <span class="grad">Banana</span> puzzle! 🍌</h1>
+      <p>Find the missing digit before time runs out, and climb the live leaderboard.</p>
+      <div id="cta"></div>
+    </section>
+
+    <section class="grid two">
+      <div class="card" id="authCard">
+        <div class="tabs">
+          <button class="active" data-tab="login">Log in</button>
+          <button data-tab="register">Create account</button>
+        </div>
+        <form id="loginForm">
+          <label for="lu">Username</label><input id="lu" autocomplete="username" required>
+          <label for="lp">Password</label><input id="lp" type="password" autocomplete="current-password" required>
+          <p><button type="submit">Log in</button></p>
+        </form>
+        <form id="registerForm" class="hidden">
+          <label for="ru">Username (3-30 letters, numbers, _)</label><input id="ru" autocomplete="username" required>
+          <label for="re">Email</label><input id="re" type="email" autocomplete="email" required>
+          <label for="rp">Password (min 8 characters)</label><input id="rp" type="password" autocomplete="new-password" required>
+          <p><button type="submit">Create account</button></p>
+        </form>
+        <p id="msg" class="msg"></p>
+      </div>
+
+      <div class="card">
+        <h2>🔴 Live feed <span class="pill" id="online">0 online</span></h2>
+        <ul class="feed" id="feed"><li class="muted">Waiting for the next finished game...</li></ul>
+      </div>
+    </section>
+
+    <section class="grid three">
+      <div class="card step"><span class="num">1</span><h3>Look at the puzzle</h3><p class="muted">A banana equation has one digit missing.</p></div>
+      <div class="card step"><span class="num">2</span><h3>Pick the digit</h3><p class="muted">Click 0-9 or use your keyboard. Beat the clock!</p></div>
+      <div class="card step"><span class="num">3</span><h3>Earn badges</h3><p class="muted">Build streaks, unlock achievements, top the leaderboard.</p></div>
+    </section>
+  </main>
+  <script type="module" src="/js/home.js"></script>
+</body>
+</html>
