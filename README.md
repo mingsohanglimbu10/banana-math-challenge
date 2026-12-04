@@ -1,4 +1,4 @@
-# Banana Math Challenge v2 (Advanced)
+# Banana Math Challenge 
 
 CIS046-3 Software For Enterprise, Assignment 1.
 Stack: vanilla JavaScript frontend, Node.js + Express backend, MySQL, external Banana API.
